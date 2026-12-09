@@ -1,0 +1,162 @@
+{
+  "mlp": {
+    "label": "MLP",
+    "n_params": 328838,
+    "train_time_s": 16.941614276999985,
+    "infer_ms": 0.0589281330166459,
+    "val": {
+      "accuracy": 0.9578012215435869,
+      "precision_macro": 0.9585107697198284,
+      "recall_macro": 0.9575089117811283,
+      "f1_macro": 0.9570675413729891
+    },
+    "test": {
+      "accuracy": 0.9066847641669494,
+      "precision_macro": 0.9075163721619717,
+      "recall_macro": 0.9070986065606702,
+      "f1_macro": 0.9059543638467065
+    },
+    "epochs_run": 14,
+    "best_epoch": 4
+  },
+  "rnn": {
+    "label": "RNN simple",
+    "n_params": 9286,
+    "train_time_s": 38.919096712,
+    "infer_ms": 0.05402288021719168,
+    "val": {
+      "accuracy": 0.9677956690727374,
+      "precision_macro": 0.9695943622217952,
+      "recall_macro": 0.9670154738300297,
+      "f1_macro": 0.9678360542832659
+    },
+    "test": {
+      "accuracy": 0.8411944350186631,
+      "precision_macro": 0.8453888414198265,
+      "recall_macro": 0.8425931027152549,
+      "f1_macro": 0.8418614568776374
+    },
+    "epochs_run": 25,
+    "best_epoch": 15
+  },
+  "lstm_64": {
+    "label": "LSTM 64 unit\u00e9s",
+    "n_params": 23494,
+    "train_time_s": 27.701855857000055,
+    "infer_ms": 0.0513211547336269,
+    "val": {
+      "accuracy": 0.9811215991116047,
+      "precision_macro": 0.9821443708678208,
+      "recall_macro": 0.980856672003704,
+      "f1_macro": 0.981244214071773
+    },
+    "test": {
+      "accuracy": 0.8907363420427553,
+      "precision_macro": 0.8929493519469278,
+      "recall_macro": 0.8935801566150202,
+      "f1_macro": 0.8914754797381047
+    },
+    "epochs_run": 16,
+    "best_epoch": 6
+  },
+  "lstm64_win64_recon": {
+    "label": "LSTM-64 fen\u00eatre 64 (reconstruit)",
+    "n_params": 23494,
+    "train_time_s": 29.627513202000046,
+    "infer_ms": 0.037653700536509876,
+    "val": {
+      "accuracy": 0.9663910376100293,
+      "precision_macro": 0.9696476331768323,
+      "recall_macro": 0.9659901337735932,
+      "f1_macro": 0.9661947098560798
+    },
+    "test": {
+      "accuracy": 0.9139977239473256,
+      "precision_macro": 0.9156091340829859,
+      "recall_macro": 0.9146200651437821,
+      "f1_macro": 0.9143982343303018
+    },
+    "epochs_run": 15,
+    "best_epoch": 5
+  },
+  "lstm64_win128_recon": {
+    "label": "LSTM-64 fen\u00eatre 128 (reconstruit)",
+    "n_params": 23494,
+    "train_time_s": 21.688679278999984,
+    "infer_ms": 0.04234284390906839,
+    "val": {
+      "accuracy": 0.9683509161576902,
+      "precision_macro": 0.9695710155113842,
+      "recall_macro": 0.9706846523659897,
+      "f1_macro": 0.9689219625662996
+    },
+    "test": {
+      "accuracy": 0.8785205293518833,
+      "precision_macro": 0.8828750520094676,
+      "recall_macro": 0.8809681768896299,
+      "f1_macro": 0.8786583019817525
+    },
+    "epochs_run": 17,
+    "best_epoch": 7
+  },
+  "lstm64_win256_recon": {
+    "label": "LSTM-64 fen\u00eatre 256 (reconstruit)",
+    "n_params": 23494,
+    "train_time_s": 12.906049384000085,
+    "infer_ms": 0.08662446274514628,
+    "val": {
+      "accuracy": 0.979746835443038,
+      "precision_macro": 0.9801991391522283,
+      "recall_macro": 0.9810495385255856,
+      "f1_macro": 0.9801344601053464
+    },
+    "test": {
+      "accuracy": 0.8596078431372549,
+      "precision_macro": 0.8619444985391457,
+      "recall_macro": 0.8652162043195631,
+      "f1_macro": 0.8594499959411883
+    },
+    "epochs_run": 15,
+    "best_epoch": 5
+  },
+  "lstm_32": {
+    "label": "LSTM 32 unit\u00e9s",
+    "n_params": 7878,
+    "train_time_s": 18.00786514699996,
+    "infer_ms": 0.04622812521208024,
+    "val": {
+      "accuracy": 0.9511382565241533,
+      "precision_macro": 0.9588253259640043,
+      "recall_macro": 0.9481035336694813,
+      "f1_macro": 0.9505370434903715
+    },
+    "test": {
+      "accuracy": 0.8717339667458432,
+      "precision_macro": 0.8725851021542409,
+      "recall_macro": 0.8730097874912879,
+      "f1_macro": 0.8724757736869156
+    },
+    "epochs_run": 13,
+    "best_epoch": 3
+  },
+  "lstm_128": {
+    "label": "LSTM 128 unit\u00e9s",
+    "n_params": 79302,
+    "train_time_s": 28.249966298999993,
+    "infer_ms": 0.0680888720732768,
+    "val": {
+      "accuracy": 0.9877845641310383,
+      "precision_macro": 0.9882639745875039,
+      "recall_macro": 0.9882385601051332,
+      "f1_macro": 0.9879387595078083
+    },
+    "test": {
+      "accuracy": 0.9270444519850696,
+      "precision_macro": 0.929180282549042,
+      "recall_macro": 0.9288337939542936,
+      "f1_macro": 0.9283787775175038
+    },
+    "epochs_run": 22,
+    "best_epoch": 12
+  }
+}

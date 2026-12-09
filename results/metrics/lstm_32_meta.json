@@ -1,0 +1,8 @@
+{
+  "name": "lstm_32",
+  "train_time_s": 18.00786514699996,
+  "signature": "{\"Xte\": [2947, 128, 9], \"Xtr\": [5551, 128, 9], \"Xval\": [1801, 128, 9], \"hp\": {\"batch_size\": 64, \"clipnorm\": 1.0, \"dropout\": 0.3, \"early_stopping_patience\": 10, \"epochs\": 60, \"head_units\": 64, \"l2\": 0.0001, \"learning_rate\": 0.001, \"lstm_units\": 64, \"min_lr\": 1e-05, \"mlp_units\": [256, 128], \"reduce_lr_factor\": 0.5, \"reduce_lr_patience\": 4, \"rnn_units\": 64, \"val_size\": 0.2}, \"seed\": 42}",
+  "seed": 42,
+  "tensorflow": "2.21.0",
+  "date": "2026-12-09T10:14:45"
+}

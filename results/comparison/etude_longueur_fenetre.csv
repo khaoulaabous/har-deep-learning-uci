@@ -1,0 +1,4 @@
+Modèle,Longueur,Test (nb fenêtres),Paramètres,Époques,Meilleure époque,Entraînement (s),Inférence (ms/fenêtre),Val Acc,Val F1 macro,Test Acc,Test Précision macro,Test Rappel macro,Test F1 macro
+LSTM-64 fenêtre 64 (reconstruit),64,6151,23494,15,5,29.6,0.0377,0.9664,0.9662,0.914,0.9156,0.9146,0.9144
+LSTM-64 fenêtre 128 (reconstruit),128,2947,23494,17,7,21.7,0.0423,0.9684,0.9689,0.8785,0.8829,0.881,0.8787
+LSTM-64 fenêtre 256 (reconstruit),256,1275,23494,15,5,12.9,0.0866,0.9797,0.9801,0.8596,0.8619,0.8652,0.8594

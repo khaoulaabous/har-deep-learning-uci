@@ -1,0 +1,4 @@
+Modèle,Paramètres,Époques,Meilleure époque,Entraînement (s),Inférence (ms/fenêtre),Val Acc,Val F1 macro,Test Acc,Test Précision macro,Test Rappel macro,Test F1 macro
+MLP,328838,14,4,16.9,0.0589,0.9578,0.9571,0.9067,0.9075,0.9071,0.906
+RNN simple,9286,25,15,38.9,0.054,0.9678,0.9678,0.8412,0.8454,0.8426,0.8419
+LSTM 64 unités,23494,16,6,27.7,0.0513,0.9811,0.9812,0.8907,0.8929,0.8936,0.8915

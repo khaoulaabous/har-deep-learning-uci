@@ -1,0 +1,96 @@
+{
+  "best_model_name": "lstm_128",
+  "best_model_label": "LSTM 128 unit\u00e9s",
+  "selection_rule": "F1-score macro sur la validation (s\u00e9par\u00e9e par sujet), puis val_loss la plus faible",
+  "n_parameters": 79302,
+  "window_length": 128,
+  "n_channels": 9,
+  "sampling_rate_hz": 50,
+  "signal_names": [
+    "body_acc_x",
+    "body_acc_y",
+    "body_acc_z",
+    "body_gyro_x",
+    "body_gyro_y",
+    "body_gyro_z",
+    "total_acc_x",
+    "total_acc_y",
+    "total_acc_z"
+  ],
+  "class_names": [
+    "WALKING",
+    "WALKING_UPSTAIRS",
+    "WALKING_DOWNSTAIRS",
+    "SITTING",
+    "STANDING",
+    "LAYING"
+  ],
+  "input_shape": [
+    128,
+    9
+  ],
+  "normalization": "z-score par canal, statistiques du train (scaler.json)",
+  "val_metrics": {
+    "accuracy": 0.9877845641310383,
+    "precision_macro": 0.9882639745875039,
+    "recall_macro": 0.9882385601051332,
+    "f1_macro": 0.9879387595078083
+  },
+  "test_metrics": {
+    "accuracy": 0.9270444519850696,
+    "precision_macro": 0.929180282549042,
+    "recall_macro": 0.9288337939542936,
+    "f1_macro": 0.9283787775175038
+  },
+  "train_subjects": [
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    16,
+    17,
+    19,
+    21,
+    22,
+    23,
+    26,
+    28,
+    29,
+    30
+  ],
+  "val_subjects": [
+    1,
+    3,
+    15,
+    25,
+    27
+  ],
+  "seed": 42,
+  "hyperparameters": {
+    "val_size": 0.2,
+    "epochs": 60,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "clipnorm": 1.0,
+    "early_stopping_patience": 10,
+    "reduce_lr_patience": 4,
+    "reduce_lr_factor": 0.5,
+    "min_lr": 1e-05,
+    "dropout": 0.3,
+    "l2": 0.0001,
+    "mlp_units": [
+      256,
+      128
+    ],
+    "rnn_units": 64,
+    "lstm_units": 64,
+    "head_units": 64
+  },
+  "quick_test": false,
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "python_version": "3.13.16",
+  "created": "2026-12-09T10:17:13"
+}

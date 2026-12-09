@@ -1,0 +1,4 @@
+Modèle,Unités,Paramètres couche LSTM,Paramètres,Époques,Meilleure époque,Entraînement (s),Inférence (ms/fenêtre),Val Acc,Val F1 macro,Test Acc,Test Précision macro,Test Rappel macro,Test F1 macro
+LSTM 32 unités,32,5376,7878,13,3,18.0,0.0462,0.9511,0.9505,0.8717,0.8726,0.873,0.8725
+LSTM 64 unités,64,18944,23494,16,6,27.7,0.0513,0.9811,0.9812,0.8907,0.8929,0.8936,0.8915
+LSTM 128 unités,128,70656,79302,22,12,28.2,0.0681,0.9878,0.9879,0.927,0.9292,0.9288,0.9284
