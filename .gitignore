@@ -1,0 +1,22 @@
+# Dataset original
+UCI HAR Dataset/
+
+# Cache
+cache/
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests rapides
+models_quicktest/
+results_quicktest/
+
+# Fichiers temporaires
+*.log
+.DS_Store
